@@ -16,6 +16,9 @@ https://specials.michigandaily.com/2026/hockeyfaceoff/
 ## Best of Ann Arbor 2026 Vote
 https://specials.michigandaily.com/2026/best-of-ann-arbor/voting/
 
+## Divine Reads B-Side
+https://specials.michigandaily.com/2026/divine-reads-bside/
+
 ## CSG Activity Map
 https://specials.michigandaily.com/2025/student-governments-map/
 
